@@ -8,7 +8,7 @@
 | 2 | Phones 2 to 11 | join Phone 1's hotspot, then open RigSync | header `SYNCED`, line `leader <ip> reply … offset … ago`; clients have no buttons | about 10 s each |
 | 3 | Phone 1 | drag the **exposure** and **ISO** sliders | previews neither too bright nor too dark on every phone; a value is sent to all phones when you release the slider | |
 | 4 | Phone 1 | tap **ALIGN PHASES** | `phase err` on every phone goes from red (tens of ms) to green (about 0.1 ms or less), with `aligned: err … after N injections` | about 10 s |
-| 5 | Phone 1 | tap **RECORD VIDEO**; tap it again to stop | button turns red `RECORDING…`, status `● REC mm:ss`; clients show a toast `Started recording video` | the take |
+| 5 | Phone 1 | tap **RECORD VIDEO**; tap it again to stop. This starts the encoders, not the shutters: the frames were aligned in step 4 | button turns red `RECORDING…`, status `● REC mm:ss`; clients show a toast `Started recording video` | the take |
 | 6 | Phone 1 | tap **RESET ALL** once it no longer reads `Waiting` | every phone restarts the app and comes back `SYNCED`; then redo steps 3 and 4 before the next take | about 15 s |
 
 ![Leader in standby](docs/img/leader-standby.png)
