@@ -15,9 +15,10 @@
 ## Pi-led configuration
 
 1. With more than 11 phones, use the Raspberry Pi as the base station.
-2. Plug the Wi-Fi adapter into the Pi, then power on the Pi.
-3. Connect your own device, such as a laptop or an iPad, to the Pi's Wi-Fi network, **syncbench**, and open the console
-   page at <http://10.73.0.1:8080>.
+2. Plug the Wi-Fi adapter into the Pi, then power on the Pi. Its Wi-Fi network is **syncbench**, and the password is
+   11111111.
+3. Connect your own device, such as a laptop or an iPad, to **syncbench**, and open the console page at
+   <http://10.73.0.1:8080>.
 4. Connect every phone's Wi-Fi to **syncbench**. Then follow steps 3 to 6 of the phone-led configuration, with the
    console page in place of phone 1's app.
 
